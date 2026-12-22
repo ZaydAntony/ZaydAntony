@@ -1,14 +1,29 @@
-Hi there! 👋
-Zayd here, a software developer from Kenya.
+# Zayd Antony
 
-I'm passionate about building backend systems and AI-powered tools that solve real problems. Most of what I know has come from shipping projects, breaking things, fixing them, and repeating the process.
+**Backend Developer | Technology Enthusiast | Problem Solver**
 
-Lately, I've been exploring Django, React, cloud deployment, and AI integrations while building products from the ground up. My goal is to create software that's useful, scalable, and a little fun to use.
+I'm a resourceful developer based in Nairobi, Kenya, with a focus on Python, Django and backend engineering. I enjoy building practical software, exploring technology and finding creative solutions to problems.
 
-Outside of coding, I'm usually experimenting with new ideas, learning about startups and technology, or working on the next side project that seemed like a good idea at 2 a.m.
+Beyond development, I have foundational knowledge of cybersecurity and hands-on IT support, with a growing interest in solutions architecture and experimenting with electronics projects. I'm always curious about how things work, from software systems to the hardware behind them.
 
-Thanks for stopping by!
+### Tech Stack & Tools
 
-##👨🏼‍💻Ask me about Django.
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,django,js,react,postgres,supabase,git,github,docker,vscode,linux,html,css" />
+</p>
 
+### Other Interests
 
+- **Cybersecurity:** Foundational security knowledge and secure computing practices.
+- **IT Support:** Troubleshooting, technical support and problem-solving.
+- **Solutions Architecture:** Designing systems that connect technology with real-world needs.
+- **Electronics:** Looking to explore hands-on hardware, microcontrollers and fun electronics projects.(😉stay tuned).
+
+---
+
+<p align="center">
+  <a href="https://zayd-xi.vercel.app">Portfolio</a> ·
+  <a href="https://github.com/ZaydAntony">GitHub</a>
+  <br/>
+  <sub>Resourceful by nature. Curious by default. Always building.</sub>
+</p>
